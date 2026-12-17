@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
+    <title>Kavishka Shenal | Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
@@ -22,6 +22,7 @@
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
                 <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
                 <a href="#projects">Projects</a>
                 <a href="#contact">Contact</a>
             </nav>
@@ -37,12 +38,9 @@
                     I'm an <span>Undergraduate Software Engineer</span>
                 </h3>
                 <p>
-                    am Kavishka Gimhan Shenal, an enthusiastic software engineering student at SLIIT City University. I
-am passionate about technology and problem-solving, with a strong interest in developing
-innovative software solutions. I thrive in collaborative environments and am eager to contribute my
-skills and grow professionally in the field of software engineering.
-
-
+                    I'm Kavishka Gimhan Shenal, an IT undergraduate at SLIIT City Uni specialising in software engineering.
+                    I'm looking for a Software Engineering Internship where I can apply my programming, problem-solving
+                    and software development skills, and keep learning new technologies along the way.
                 </p>
                 <div class="social-icons">
                     <a href="https://www.linkedin.com/in/kavishka-shenal/"><i class="bx bxl-linkedin-square"></i></a>
@@ -69,10 +67,11 @@ skills and grow professionally in the field of software engineering.
             <div class="about-content">
                 <h2>About <span>Me</span></h2>
                 <p>
-                    I'm Kavishka Gimhan Shenal, an enthusiastic software engineering student at SLIIT City University. I
-                    am passionate about technology and problem-solving, with a strong interest in developing
-                    innovative software solutions. I thrive in collaborative environments and am eager to contribute my
-                    skills and grow professionally in the field of software engineering.
+                    I'm Kavishka Gimhan Shenal, a motivated IT undergraduate at SLIIT City Uni, continuing to a BSc (Hons)
+                    in Information Technology specialising in Software Engineering with the University of Bedfordshire.
+                    I've built academic and personal projects across web, desktop and AI, from MERN and PHP web apps to
+                    C#/.NET desktop software and Gemini-powered tools. I'm a quick learner with strong organisational and
+                    multitasking skills, and I'm currently President of the SCU Art Circle.
                 </p>
 <div class="btn-group">
     <a href="#" class="btn">Read More</a>
@@ -191,6 +190,21 @@ skills and grow professionally in the field of software engineering.
 </div>
 
 <div class="skill-card">
+    <i class='bx bxl-python'></i>
+    <h4>Django</h4>
+</div>
+
+<div class="skill-card">
+    <i class='bx bx-bolt-circle'></i>
+    <h4>FastAPI</h4>
+</div>
+
+<div class="skill-card">
+    <i class='bx bx-windows'></i>
+    <h4>.NET</h4>
+</div>
+
+<div class="skill-card">
     <i class='bx bxl-android'></i>
     <h4>Android</h4>
 </div>
@@ -234,52 +248,114 @@ skills and grow professionally in the field of software engineering.
     <h4>MS Power Apps</h4>
 </div>
 
+<div class="skill-card">
+    <i class='bx bx-brain'></i>
+    <h4>Gemini API</h4>
+</div>
+
     </div>
+        </section>
+
+        <section class="education" id="education">
+            <h2 class="heading">My <span>Journey</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">2026 - 2027</span>
+                    <h3>BSc (Hons) in Information Technology, Software Engineering</h3>
+                    <p>University of Bedfordshire</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2024 - 2026</span>
+                    <h3>Higher Diploma in Information Technology</h3>
+                    <p>SLIIT City Uni</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2024</span>
+                    <h3>Certificate Course in Software Engineering</h3>
+                    <p>NIBM</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2023</span>
+                    <h3>G.C.E. Advanced Level (Science Stream)</h3>
+                    <p>Successfully completed</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">2019</span>
+                    <h3>G.C.E. Ordinary Level</h3>
+                    <p>Successfully completed</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Current</span>
+                    <h3>President, SCU Art Circle</h3>
+                    <p>Leading the art society at SLIIT City Uni.</p>
+                </div>
+            </div>
         </section>
 
         <section class="projects" id="projects">
             <h2 class="heading">Projects</h2>
             <div class="projects-box">
                 <div class="project-card">
-                    <img src="TriosLK.PNG" alt="">
+                    <div class="project-icon"><i class="bx bx-code-alt"></i></div>
+                    <h3>AI Code Reviewer</h3>
+                    <p>An AI-powered code assistant and study supporter built on the Gemini API. It reviews code and helps students understand and improve what they write.</p>
+                    <p class="project-tech">React · HTML · CSS · JavaScript · Gemini API</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon"><i class="bx bx-brain"></i></div>
+                    <h3>AI SaaS Application</h3>
+                    <p>A full-stack, AI-powered SaaS web application with a Python backend built on Django and FastAPI.</p>
+                    <p class="project-tech">Python · Django · FastAPI · HTML · JavaScript</p>
+                </div>
+                <div class="project-card">
+                    <img src="TriosLK.PNG" alt="TriosLK Academy screenshot">
                     <h3>TriosLK Academy</h3>
-                    <p>TRIOS Academy is a modern desktop-based Learning Management System designed to streamline education management for students, teachers, and administrators. It includes features such as course management, student dashboards, volunteer coordination, project sessions, and performance tracking. The application provides a clean and structured interface to manage learning activities efficiently and improve collaboration between users in an academic environment.</p>
-                    <a href="https://github.com/shlezorg/TriosLK-Academy" class="btn" target="_blank">
+                    <p>A learning management platform for students, teachers and administrators. My contribution was the Financial Management System and the Student Dashboard.</p>
+                    <p class="project-tech">React.js · Node.js · MongoDB</p>
+                    <a href="https://github.com/shlezorg/TriosLK-Academy" class="btn" target="_blank" rel="noopener noreferrer">
                         Review Project
                     </a>
                 </div>
                 <div class="project-card">
-                    <img src="HarmonyHub.PNG" alt="">
+                    <img src="HarmonyHub.PNG" alt="Harmony Hub screenshot">
                     <h3>Harmony Hub</h3>
-                    <p>Harmony Hub is a desktop e-commerce application designed for buying and managing musical instruments and studio equipment. It provides a smooth shopping experience with categorized product listings, inventory management, and a modern UI tailored for musicians and music lovers. The platform focuses on simplicity, performance, and a visually appealing interface for browsing instruments like guitars, pianos, and audio gear.</p>
-                    <a href="https://github.com/shlezorg/Harmony-Hub" class="btn" target="_blank">
+                    <p>An online e-commerce platform for buying musical instruments and studio equipment, with categorised product listings and a shopping experience built for musicians.</p>
+                    <p class="project-tech">HTML · CSS · JavaScript · PHP</p>
+                    <a href="https://github.com/shlezorg/Harmony-Hub" class="btn" target="_blank" rel="noopener noreferrer">
                         Review Project
                     </a>
                 </div>
                 <div class="project-card">
-                    <img src="AI_project.PNG" alt="">
-                    <h3>StudyGenie AI</h3>
-                    <p>StudyGenie AI is an AI-powered desktop assistant designed to support students in their learning journey. It helps with answering questions, generating quizzes, summarizing notes, and creating personalized study plans. The application integrates AI features to provide a smarter and more efficient way of studying.</p>
-                    <a href="https://github.com/shlezorg/Study-Genie" class="btn" target="_blank">
-                        Review Project
-                    </a>
+                    <div class="project-icon"><i class="bx bx-headphone"></i></div>
+                    <h3>JBL Headset Store</h3>
+                    <p>A professional-level e-commerce website for JBL headsets, built from scratch with a clean, responsive front end.</p>
+                    <p class="project-tech">HTML · CSS · JavaScript</p>
                 </div>
                 <div class="project-card">
-                    <img src="MathsInstitute.PNG" alt="">
-                    <h3>SMA by Shenal</h3>
-                    <p>SMA(Smart Maths Academy) is an interactive desktop application built to enhance mathematics learning through digital tools and visualization. It supports students and teachers with lessons, quizzes, formulas, and graphical problem-solving. The system is designed to make math learning more engaging, structured, and accessible through a modern educational interface.</p>
-                    <a href="https://github.com/shlezorg/SMA-by-Shenal" class="btn" target="_blank">
-                        Review Project
-                    </a>
-                </div>
-                <div class="project-card">
-                    <img src="Savefy.PNG" alt="">
+                    <img src="Savefy.PNG" alt="Investify screenshot">
                     <h3>Investify</h3>
-                    <p>Investify is a smart personal finance and expense tracking desktop application designed to help users manage income, expenses, and savings efficiently. It provides detailed financial insights through charts, reports, and budgeting tools, enabling users to improve financial planning and decision-making.</p>                    
-                    <a href="https://github.com/shlezorg/Investify" class="btn" target="_blank">
+                    <p>A personal finance desktop application for managing income, expenses and savings, with charts, reports and budgeting tools to support better financial decisions.</p>
+                    <p class="project-tech">C# · .NET · SQL Server</p>
+                    <a href="https://github.com/shlezorg/Investify" class="btn" target="_blank" rel="noopener noreferrer">
                         Review Project
                     </a>
-                </div> 
+                </div>
+                <div class="project-card">
+                    <img src="AI_project.PNG" alt="StudyGenie AI screenshot">
+                    <h3>StudyGenie AI</h3>
+                    <p>An AI-powered study assistant that answers questions, generates quizzes, summarises notes and builds personalised study plans.</p>
+                    <a href="https://github.com/shlezorg/Study-Genie" class="btn" target="_blank" rel="noopener noreferrer">
+                        Review Project
+                    </a>
+                </div>
+                <div class="project-card">
+                    <img src="MathsInstitute.PNG" alt="SMA by Shenal screenshot">
+                    <h3>SMA by Shenal</h3>
+                    <p>Smart Maths Academy, an interactive application for maths learning with lessons, quizzes, formulas and graphical problem-solving.</p>
+                    <a href="https://github.com/shlezorg/SMA-by-Shenal" class="btn" target="_blank" rel="noopener noreferrer">
+                        Review Project
+                    </a>
+                </div>
             </div><!-- Project content will go here -->
         </section>
 
@@ -316,12 +392,12 @@ skills and grow professionally in the field of software engineering.
 
         <div class="faq-item">
             <h3>Do you accept freelance projects?</h3>
-            <p class="faq-answer">Yes! I'm available for freelance work anp collaborations.</p>
+            <p class="faq-answer">Yes! I'm available for freelance work and collaborations.</p>
         </div>
 
         <div class="faq-item">
             <h3>What technologies do you use?</h3>
-            <p class="faq-answer">React, Node.js, Java, C#, MongoDB, Firebape, SQL and more.</p>
+            <p class="faq-answer">React, Node.js, Express, Python (Django, FastAPI), PHP, Java, C#/.NET, MongoDB, Firebase, SQL Server and more.</p>
         </div>
 
     </div>
@@ -347,6 +423,9 @@ skills and grow professionally in the field of software engineering.
                     </li>
                     <li>
                         <a href="#skills">Skills</a>
+                    </li>
+                    <li>
+                        <a href="#education">Education</a>
                     </li>
                     <li>
                         <a href="#projects">Projects</a>

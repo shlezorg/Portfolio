@@ -30,7 +30,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 4rem 15%;
+    padding: 4rem 10%;
     z-index: 1000;
 }
 #menu-icon{
@@ -40,6 +40,7 @@ body{
 }
 .logo{
     font-size: 2.5rem;
+    white-space: nowrap;
     color: var(--text-color);
     cursor: pointer;
     font-weight: 800;
@@ -57,11 +58,15 @@ span{
     background-clip: text;
     color :transparent;
 }
+.navbar{
+    white-space: nowrap;
+}
 .navbar a{
     font-size: 1.5rem;
     color: var(--text-color);
-    margin-left: 4rem;
+    margin-left: 2.5rem;
     font-weight: 500;
+    white-space: nowrap;
     transition: 0.3s ease-in-out;
     border-bottom: 3px solid transparent;
 }
@@ -70,6 +75,8 @@ span{
     color: var(--main-color);
 }
 .gradient-btn{
+    margin-left: 2rem;
+    white-space: nowrap;
     font-size: 1.5rem;
     padding: 1rem 2rem;
     border-radius: 3rem;
@@ -603,5 +610,81 @@ height: 100%;
 
     .skill-card h4{
         font-size:1.2rem;
+    }
+}
+/* Education & activities */
+.education{
+    background-color: var(--secondary-bg-color);
+}
+.timeline{
+    max-width: 900px;
+    margin: 0 auto;
+    border-left: 3px solid var(--main-color);
+    padding-left: 3rem;
+}
+.timeline-item{
+    position: relative;
+    background: var(--bg-color);
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    padding: 2rem 2.5rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 0 5px var(--main-color);
+    transition: 0.3s ease-in-out;
+}
+.timeline-item::before{
+    content: "";
+    position: absolute;
+    left: -4.3rem;
+    top: 2.6rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: var(--main-color);
+}
+.timeline-item:hover{
+    box-shadow: 0 0 25px var(--main-color);
+    transform: scale(1.02);
+}
+.timeline-date{
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--main-color);
+}
+.timeline-item h3{
+    font-size: 2rem;
+    margin: 0.5rem 0;
+}
+.timeline-item p{
+    font-size: 1.5rem;
+    opacity: 0.85;
+}
+
+/* Project cards without a screenshot, and tech stack line */
+.project-icon{
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 16 / 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2rem;
+    background: var(--secondary-bg-color);
+    border: 2px solid var(--main-color);
+}
+.project-icon i{
+    font-size: 8rem;
+    color: var(--main-color);
+}
+.project-card .project-tech{
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--main-color);
+    -webkit-line-clamp: 2;
+}
+
+@media (max-width: 1200px) and (min-width: 992px){
+    .navbar a{
+        margin-left: 1.8rem;
     }
 }
